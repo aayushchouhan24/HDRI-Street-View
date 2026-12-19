@@ -1,0 +1,21 @@
+
+ 
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+}
+body { overflow: hidden; font-family: system-ui, sans-serif; color: #fff; }
+canvas { display: block; cursor: grab; touch-action: none; }
+canvas:active { cursor: grabbing; }
+.ui { position: fixed; inset: 0; pointer-events: none; }
+.ui > * { pointer-events: auto; }
+.title { position: absolute; top: 20px; left: 24px; font-size: 20px; font-weight: 600; text-shadow: 0 2px 8px #0008; }
+.title small { display: block; font-size: 12px; font-weight: 400; opacity: .7; }
+.nav { position: absolute; bottom: 56px; width: 52px; height: 52px; border-radius: 50%; border: 1px solid #fff5; background: #0006; color: #fff; font-size: 22px; cursor: pointer; backdrop-filter: blur(6px); }
+.nav:hover { background: #fff3; }
+.prev { left: calc(50% - 64px); }
+.next { left: calc(50% + 12px); }
+.hint { position: absolute; bottom: 20px; width: 100%; text-align: center; font-size: 12px; opacity: .65; pointer-events: none; }
+.loading { position: absolute; top: 20px; right: 24px; font-size: 12px; opacity: .8; }
+.loading[hidden] { display: none; }
