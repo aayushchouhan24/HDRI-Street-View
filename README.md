@@ -4,7 +4,7 @@
 
 ![HDRI Street View](preview.webp)
 
-**Live:** https://aayushchouhan-ui.vercel.app/components/hdri-street-view/
+**Live:** https://aayushchouhan-projects.vercel.app/p/hdri-street-view/
 
 Walk between HDRI panoramas street-view style. Stepping to the next spot pushes the current panorama toward you while the next one fades in.
 
@@ -25,9 +25,9 @@ npm run dev
 npm run build   # production build
 ```
 
-## Part of UI Components
+## Part of Project Collection
 
-Shown with the rest of my effects at [aayushchouhan-ui.vercel.app](https://aayushchouhan-ui.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
+Shown with the rest of my effects at [Project Collection](https://aayushchouhan-projects.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
 
 ---
 
